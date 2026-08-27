@@ -324,6 +324,6 @@ Use `make clean` to remove build output and `riftc`.
 
 The host target has the broadest test coverage. The ZX Spectrum Next target needs Z88DK; compile it separately when a change touches target-specific code. `enum_test.rift` is currently known to fail on that target because of an SDCC enum syntax incompatibility.
 
-## Further reading
+## License
 
-The project wiki in `wikiroot/` describes the compiler pipeline, language syntax, runtime, and target support. Start with `wikiroot/README.md`.
+Rift is licensed under the [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`).
